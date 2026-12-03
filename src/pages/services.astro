@@ -1,11 +1,4 @@
 
-
-
-
-
-
-
-
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
@@ -82,7 +75,7 @@ const services = [
 
 <BaseLayout
   title="Services | Causeway"
-  description="Explore Causeway's services for healthcare leaders, including organizational discovery, strategic decision support, stakeholder engagement, quality improvement, and change implementation."
+  description="Explore Causeway's services in organizational discovery, problem definition, strategic decision support, stakeholder engagement, quality improvement, and meaningful change."
 >
   <section class="services">
 
@@ -96,9 +89,9 @@ const services = [
             <h1>Make sense of the messy.<br />Move toward what matters.</h1>
 
             <p>
-              Healthcare organizations face challenges that aren't always
-              easy to define, untangle, or solve. Causeway helps leaders make
-              sense of complexity, bring the right perspectives together, and
+              Organizations face challenges that aren't always easy to
+              define, untangle, or solve. Causeway helps leaders make sense
+              of complexity, bring the right perspectives together, and
               create the conditions for better decisions and meaningful
               improvement.
             </p>
@@ -108,9 +101,8 @@ const services = [
               decisions to facilitating collaboration, improving quality,
               and supporting implementation, each engagement is shaped around
               the organization's context, challenges, and desired outcomes.
-              This work is particularly grounded in healthcare, with an
-              approach that can also support other complex, people-centred
-              organizations.
+              My experience is particularly grounded in healthcare and other
+              complex, people-centred environments.
             </p>
           </div>
 
@@ -159,6 +151,62 @@ const services = [
       ))}
     </div>
 
+    <!-- CAUSEWAY CLARITY SPRINT -->
+    <section class="clarity-section">
+      <div class="clarity-inner">
+
+        <div class="clarity-content">
+          <p class="eyebrow">A Focused Way to Work Together</p>
+
+          <h2>Causeway Clarity Sprint</h2>
+
+          <p class="clarity-lead">
+            When a challenge feels complex, the first step isn't always
+            another plan. It's getting clear on what is actually happening
+            and what needs to happen next.
+          </p>
+
+          <p>
+            The Causeway Clarity Sprint is a focused, structured engagement
+            designed to help organizations move from uncertainty to a
+            clearer understanding of the challenge, the factors shaping it,
+            and the decisions or actions that will make the greatest
+            difference.
+          </p>
+
+          <p>
+            Through thoughtful discovery, evidence-informed analysis, and
+            meaningful engagement with the right people, the work creates
+            space to question assumptions, explore what's beneath the
+            surface, and identify a practical way forward.
+          </p>
+
+          <p class="clarity-emphasis">
+            Not a pre-packaged solution. A disciplined process for finding
+            the clarity the situation needs.
+          </p>
+
+          <a href="/approach" class="clarity-link">
+            Explore the Causeway approach
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="clarity-aside">
+          <p class="clarity-aside-label">A useful starting point when...</p>
+
+          <ul>
+            <li>The problem isn't as clear as it first appears</li>
+            <li>Different people see the challenge differently</li>
+            <li>Previous solutions haven't addressed the underlying issue</li>
+            <li>There are important decisions to make, but too many unknowns</li>
+            <li>You need a clearer direction before committing resources</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
     <!-- CLIENT OUTPUTS -->
     <section class="outputs-section">
       <div class="outputs-inner">
@@ -169,12 +217,15 @@ const services = [
           <h2>Practical outputs.<br />Clearer direction.</h2>
 
           <p>
-  The value of an engagement should extend beyond the conversations
-  themselves.<br />
-  Depending on the challenge and scope of the work, Causeway helps
-  organizations develop tangible outputs that create clarity, support
-  decisions, and make progress possible.
-</p>
+            The value of an engagement should extend beyond the conversations
+            themselves.
+
+            <span class="outputs-following">
+              Depending on the challenge and scope of the work, Causeway
+              helps organizations develop tangible outputs that create
+              clarity, support decisions, and make progress possible.
+            </span>
+          </p>
         </div>
 
         <div class="outputs-grid">
@@ -242,41 +293,6 @@ const services = [
           organization's needs, the questions being explored, and the
           outcomes the work is intended to support.
         </p>
-
-      </div>
-    </section>
-
-    <!-- APPROACH GROUNDED IN CURIOSITY -->
-    <section class="collaboration-section">
-      <div class="collaboration-grid">
-
-        <div class="collaboration-image">
-          <img
-            src="/causeway-values.png"
-            alt="Colleagues talking in a relaxed, contemporary meeting space with warm natural light"
-            loading="lazy"
-          />
-        </div>
-
-        <div class="collaboration-content">
-          <p class="eyebrow">An Approach Grounded in Curiosity</p>
-
-          <h2>Better decisions start with better questions.</h2>
-
-          <p>
-            Complex challenges rarely have straightforward answers.
-            Meaningful progress begins with curiosity, a willingness to
-            challenge assumptions, and an openness to perspectives that
-            might otherwise be overlooked.
-          </p>
-
-          <p>
-            The goal isn't simply to find an answer. It's to understand
-            the problem well enough to make a decision that moves things
-            in the right direction, then support the work of putting that
-            decision into practice.
-          </p>
-        </div>
 
       </div>
     </section>
@@ -457,6 +473,125 @@ const services = [
   }
 
 
+  /* CAUSEWAY CLARITY SPRINT */
+
+  .clarity-section {
+    background: #FFFFFF;
+    color: #23364A;
+    padding: 95px 7%;
+  }
+
+  .clarity-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 85px;
+    align-items: center;
+  }
+
+  .clarity-content .eyebrow {
+    color: #668A9A;
+  }
+
+  .clarity-content h2 {
+    margin: 0 0 25px;
+    color: #23364A;
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  .clarity-content > p:not(.eyebrow) {
+    color: #394D5C;
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 20px;
+  }
+
+  .clarity-content .clarity-lead {
+    color: #23364A;
+    font-size: 19px;
+    line-height: 1.8;
+  }
+
+  .clarity-content .clarity-emphasis {
+    margin-top: 28px;
+    color: #23364A;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-style: italic;
+  }
+
+  .clarity-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+    color: #23364A;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #668A9A;
+    padding-bottom: 7px;
+    transition: color 0.2s ease;
+  }
+
+  .clarity-link:hover {
+    color: #668A9A;
+  }
+
+  .clarity-link span {
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  .clarity-aside {
+    background: #E9EEF0;
+    padding: 40px 38px;
+    border-left: 4px solid #668A9A;
+  }
+
+  .clarity-aside-label {
+    margin: 0 0 25px;
+    color: #23364A;
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    line-height: 1.4;
+  }
+
+  .clarity-aside ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .clarity-aside li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 17px;
+    color: #394D5C;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .clarity-aside li:last-child {
+    margin-bottom: 0;
+  }
+
+  .clarity-aside li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #668A9A;
+  }
+
+
   /* CLIENT OUTPUTS */
 
   .outputs-section {
@@ -493,6 +628,11 @@ const services = [
     color: #394D5C;
     font-size: 17px;
     line-height: 1.85;
+  }
+
+  .outputs-following {
+    display: block;
+    margin-top: 15px;
   }
 
   .outputs-grid {
@@ -569,57 +709,6 @@ const services = [
   }
 
 
-  /* APPROACH GROUNDED IN CURIOSITY */
-
-  .collaboration-section {
-    background: #FFFFFF;
-    color: #23364A;
-    padding: 85px 7%;
-  }
-
-  .collaboration-grid {
-    max-width: 1250px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 0.9fr;
-    gap: 85px;
-    align-items: center;
-  }
-
-  .collaboration-image {
-    height: 410px;
-    overflow: hidden;
-    border-radius: 3px;
-  }
-
-  .collaboration-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-
-  .collaboration-content .eyebrow {
-    color: #668A9A;
-  }
-
-  .collaboration-content h2 {
-    margin: 0 0 25px;
-    color: #23364A;
-    font-family: "Playfair Display", serif;
-    font-size: 36px;
-    font-weight: 400;
-    line-height: 1.35;
-  }
-
-  .collaboration-content > p:not(.eyebrow) {
-    color: #23364A;
-    font-size: 17px;
-    line-height: 1.85;
-    margin-bottom: 20px;
-  }
-
-
   /* CLOSING SECTION */
 
   .services-closing {
@@ -660,7 +749,7 @@ const services = [
   }
 
 
-  /* MOBILE */
+  /* TABLET */
 
   @media (max-width: 850px) {
     .intro-grid {
@@ -680,6 +769,15 @@ const services = [
       font-size: 27px;
     }
 
+    .clarity-inner {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .clarity-section {
+      padding: 75px 6%;
+    }
+
     .outputs-section {
       padding: 70px 6%;
     }
@@ -691,20 +789,10 @@ const services = [
     .output-card {
       padding: 28px 25px;
     }
-
-    .collaboration-grid {
-      grid-template-columns: 1fr;
-      gap: 40px;
-    }
-
-    .collaboration-image {
-      height: 350px;
-    }
-
-    .collaboration-content h2 {
-      font-size: 32px;
-    }
   }
+
+
+  /* MOBILE */
 
   @media (max-width: 600px) {
     .services-intro {
@@ -753,6 +841,38 @@ const services = [
       font-size: 16px;
     }
 
+    .clarity-section {
+      padding: 60px 7%;
+    }
+
+    .clarity-content h2 {
+      font-size: 32px;
+    }
+
+    .clarity-content > p:not(.eyebrow) {
+      font-size: 16px;
+    }
+
+    .clarity-content .clarity-lead {
+      font-size: 18px;
+    }
+
+    .clarity-content .clarity-emphasis {
+      font-size: 19px;
+    }
+
+    .clarity-aside {
+      padding: 30px 25px;
+    }
+
+    .clarity-aside-label {
+      font-size: 21px;
+    }
+
+    .clarity-aside li {
+      font-size: 15px;
+    }
+
     .outputs-section {
       padding: 55px 7%;
     }
@@ -794,22 +914,6 @@ const services = [
       font-size: 14px;
     }
 
-    .collaboration-section {
-      padding: 55px 7%;
-    }
-
-    .collaboration-image {
-      height: 260px;
-    }
-
-    .collaboration-content h2 {
-      font-size: 29px;
-    }
-
-    .collaboration-content > p:not(.eyebrow) {
-      font-size: 16px;
-    }
-
     .services-closing {
       padding: 60px 7%;
     }
@@ -827,6 +931,3 @@ const services = [
     }
   }
 </style>
-
-
-
