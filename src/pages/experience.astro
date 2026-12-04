@@ -5,32 +5,45 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="Experience | Causeway"
-  description="Meet Krista Chapman, Founder and Principal of Causeway Decision Quality Consultancy. Explore the leadership experience, education, and perspective behind her approach to organizational decision-making and improvement."
+  description="Meet Krista Chapman, Founder and Principal of Causeway Decision Quality Consultancy, and explore the experience and education informing her approach to organizational challenges."
 >
   <main class="experience-page">
     <section class="experience-section">
       <div class="experience-container">
 
-        <p class="eyebrow">ABOUT THE FOUNDER</p>
+        <p class="eyebrow">About the Founder</p>
 
         <h1>The Experience Behind the Work</h1>
 
+        <div class="founder-image-container">
+          <img
+            src="/causeway-founder-headshot.png"
+            alt="Krista Chapman, Founder and Principal of Causeway Decision Quality Consultancy"
+            class="founder-image"
+          />
+        </div>
+
         <div class="experience-content">
 
-          <figure class="founder-image">
-            <img
-              src="/causeway-founder-headshot.png"
-              alt="Krista Chapman, Founder and Principal of Causeway Decision Quality Consultancy"
-            />
-          </figure>
+          <p>
+            Causeway was founded by Krista Chapman, whose perspective
+            on organizational challenges has been shaped by more than
+            15 years of leadership across clinical practice, operations,
+            quality, and organizational improvement.
+          </p>
 
           <p>
-            Causeway was founded by Krista Chapman, whose perspective on
-            organizational challenges has been shaped by more than 15 years
-            of leadership across clinical practice, operations, quality,
-            and organizational improvement.
+            Her healthcare experience spans a broad range of clinical
+            and organizational environments, including acute care,
+            emergency medicine, medical and intensive care, continuing
+            care, community-based services, and corporate healthcare
+            leadership. Working across these settings, from frontline
+            clinical practice to senior executive leadership, has
+            given her an understanding of the different perspectives,
+            competing priorities, and interconnected systems that
+            shape healthcare delivery and organizational performance.
           </p>
-My healthcare experience spans a broad range of clinical and organizational environments, including acute care, emergency medicine, medical and intensive care, continuing care, community-based services, and corporate healthcare leadership. Having worked across these settings, from frontline clinical practice to senior executive leadership, I bring an understanding of the different perspectives, competing priorities, and interconnected systems that shape healthcare delivery and organizational performance.
+
           <p>
             Her career spans frontline support and nursing roles,
             operational leadership, and senior executive positions.
@@ -42,22 +55,24 @@ My healthcare experience spans a broad range of clinical and organizational envi
 
           <p>
             As a former Assistant Vice President of Clinical, Quality
-            and Risk, and Operational Excellence at Canada's largest community healthcare provider, Krista
-            worked coast to coast alongside executive teams, multidisciplinary leaders,
-            and frontline professionals.
-            Her experience includes organizational strategy, quality
-            and performance, operational excellence, digital health,
-            and navigating complex organizational change.
+            and Risk, and Operational Excellence at Canada's largest
+            community healthcare provider, Krista worked coast to
+            coast alongside executive teams, multidisciplinary
+            leaders, and frontline professionals. Her experience
+            includes organizational strategy, quality and performance,
+            operational excellence, digital health, and navigating
+            complex organizational change.
           </p>
 
           <p>
-            Colleagues have recognized her ability to connect strategic
-            thinking with operational realities, bring diverse
-            perspectives together, and look beyond immediate challenges
-            to understand the systems and conditions shaping them.
-            She values thoughtful questions, constructive challenge,
-            and the kind of open dialogue that helps organizations
-            see problems differently and make more considered decisions.
+            Colleagues have recognized her ability to connect
+            strategic thinking with operational realities, bring
+            diverse perspectives together, and look beyond immediate
+            challenges to understand the systems and conditions
+            shaping them. She values thoughtful questions,
+            constructive challenge, and the kind of open dialogue
+            that helps organizations see problems differently
+            and make more considered decisions.
           </p>
 
           <p>
@@ -84,9 +99,9 @@ My healthcare experience spans a broad range of clinical and organizational envi
           <p>
             This work reinforced a principle central to Causeway:
             meaningful improvement begins with understanding the
-            right problem. It takes curiosity, evidence, and a willingness
-            to explore different perspectives before deciding what
-            needs to change.
+            right problem. It takes curiosity, evidence, and a
+            willingness to explore different perspectives before
+            deciding what needs to change.
           </p>
 
           <p>
@@ -95,9 +110,9 @@ My healthcare experience spans a broad range of clinical and organizational envi
             Executive of the Canadian College of Health Leaders.
           </p>
 
-          <p>
-            Through Causeway, she brings this experience together to
-            help organizations navigate complexity, strengthen
+          <p class="closing-paragraph">
+            Through Causeway, she brings this experience together
+            to help organizations navigate complexity, strengthen
             decision-making, and turn clearer understanding into
             meaningful, sustainable action.
           </p>
@@ -110,82 +125,95 @@ My healthcare experience spans a broad range of clinical and organizational envi
 
 <style>
   .experience-page {
-    width: 100%;
+    background: #FFFFFF;
+    color: #23364A;
   }
 
   .experience-section {
-    padding: 80px 24px 100px;
+    padding: 90px 8% 110px;
   }
 
   .experience-container {
-    max-width: 1000px;
+    max-width: 1050px;
     margin: 0 auto;
   }
 
   .eyebrow {
-    margin: 0 0 16px;
+    margin: 0 0 18px;
     color: #668A9A;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
   }
 
   h1 {
-    margin: 0 0 42px;
+    max-width: 850px;
+    margin: 0 0 35px;
     color: #23364A;
-    font-size: clamp(34px, 5vw, 48px);
-    font-weight: 500;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 5vw, 62px);
+    font-weight: 400;
     line-height: 1.2;
   }
 
-  .experience-content {
-    max-width: 900px;
-    margin: 0 auto;
-    color: #354657;
-    font-size: 16px;
-    line-height: 1.85;
-  }
-
-  .experience-content p {
-    margin: 0 0 22px;
+  .founder-image-container {
+    margin: 0 0 45px;
   }
 
   .founder-image {
-    float: right;
-    width: 31%;
-    max-width: 320px;
-    margin: 0 0 28px 38px;
-  }
-
-  .founder-image img {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 5;
+    max-width: 360px;
+    height: auto;
     object-fit: cover;
-    object-position: center;
-    border-radius: 2px;
+  }
+
+  .experience-content {
+    max-width: 850px;
+  }
+
+  .experience-content p {
+    margin: 0 0 24px;
+    color: #23364A;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+
+  .experience-content .closing-paragraph {
+    margin-top: 38px;
+    padding-top: 30px;
+    border-top: 1px solid #C2BBA8;
+    font-weight: 500;
   }
 
   @media (max-width: 700px) {
     .experience-section {
-      padding: 55px 22px 70px;
+      padding: 65px 7% 80px;
     }
 
     h1 {
-      margin-bottom: 30px;
+      font-size: 40px;
+      margin-bottom: 28px;
+    }
+
+    .founder-image-container {
+      margin-bottom: 32px;
     }
 
     .founder-image {
-      float: none;
-      width: 100%;
-      max-width: 320px;
-      margin: 0 auto 30px;
+      max-width: 100%;
     }
 
-    .experience-content {
-      font-size: 15px;
+    .experience-content p {
+      font-size: 16px;
       line-height: 1.8;
+      margin-bottom: 21px;
+    }
+
+    .experience-content .closing-paragraph {
+      margin-top: 30px;
+      padding-top: 25px;
     }
   }
 </style>
