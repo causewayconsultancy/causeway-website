@@ -17,7 +17,7 @@ const { title = "Causeway | Think deeper. Change smarter.", description = "Cause
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
 
-  <body>
+    <body>
     <header class="header">
       <a href="/" class="logo">
         <img src="/causeway-logo.png" alt="Causeway Decision Quality Consultancy" />
@@ -32,9 +32,7 @@ const { title = "Causeway | Think deeper. Change smarter.", description = "Cause
       </nav>
     </header>
 
-    <main>
-      <slot />
-    </main>
+    <slot />
 
     <footer>
       <p>© {new Date().getFullYear()} Causeway Decision Quality Consultancy Inc.</p>
