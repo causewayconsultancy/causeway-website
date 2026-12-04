@@ -15,43 +15,45 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
         <h1>The Experience Behind the Work</h1>
 
-        <div class="founder-image-container">
-          <img
-            src="/causeway-founder-headshot.png"
-            alt="Krista Chapman, Founder and Principal of Causeway Decision Quality Consultancy"
-            class="founder-image"
-          />
-        </div>
-
         <div class="experience-content">
 
-          <p>
-            Causeway was founded by Krista Chapman, whose perspective
-            on organizational challenges has been shaped by more than
-            15 years of leadership across clinical practice, operations,
-            quality, and organizational improvement.
-          </p>
+          <div class="founder-intro">
 
-          <p>
-            Her healthcare experience spans a broad range of clinical
-            and organizational environments, including acute care,
-            emergency medicine, medical and intensive care, continuing
-            care, community-based services, and corporate healthcare
-            leadership. Working across these settings, from frontline
-            clinical practice to senior executive leadership, has
-            given her an understanding of the different perspectives,
-            competing priorities, and interconnected systems that
-            shape healthcare delivery and organizational performance.
-          </p>
+            <img
+              src="/causeway-founder-headshot.png"
+              alt="Krista Chapman, Founder and Principal of Causeway Decision Quality Consultancy"
+              class="founder-image"
+            />
 
-          <p>
-            Her career spans frontline support and nursing roles,
-            operational leadership, and senior executive positions.
-            Working across Canada and the United States, she has seen
-            how decisions made at every level of an organization shape
-            the experiences of its people, the effectiveness of its
-            systems, and the outcomes it achieves.
-          </p>
+            <p>
+              Causeway was founded by Krista Chapman, whose perspective
+              on organizational challenges has been shaped by more than
+              15 years of leadership across clinical practice, operations,
+              quality, and organizational improvement.
+            </p>
+
+            <p>
+              Her healthcare experience spans a broad range of clinical
+              and organizational environments, including acute care,
+              emergency medicine, medical and intensive care, continuing
+              care, community-based services, and corporate healthcare
+              leadership. Working across these settings, from frontline
+              clinical practice to senior executive leadership, has
+              given her an understanding of the different perspectives,
+              competing priorities, and interconnected systems that
+              shape healthcare delivery and organizational performance.
+            </p>
+
+            <p>
+              Her career spans frontline support and nursing roles,
+              operational leadership, and senior executive positions.
+              Working across Canada and the United States, she has seen
+              how decisions made at every level of an organization shape
+              the experiences of its people, the effectiveness of its
+              systems, and the outcomes it achieves.
+            </p>
+
+          </div>
 
           <p>
             As a former Assistant Vice President of Clinical, Quality
@@ -157,18 +159,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     line-height: 1.2;
   }
 
-  .founder-image-container {
-    margin: 0 0 45px;
-  }
-
-  .founder-image {
-    display: block;
-    width: 100%;
-    max-width: 360px;
-    height: auto;
-    object-fit: cover;
-  }
-
   .experience-content {
     max-width: 850px;
   }
@@ -180,12 +170,41 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     line-height: 1.85;
   }
 
+  /* FOUNDER INTRODUCTION AND EMBEDDED HEADSHOT */
+
+  .founder-intro {
+    display: flow-root;
+    max-width: 850px;
+    margin-bottom: 8px;
+  }
+
+  .founder-image {
+    float: left;
+    display: block;
+    width: 270px;
+    height: auto;
+    margin: 5px 34px 22px 0;
+    border-radius: 3px;
+    object-fit: cover;
+  }
+
+  .founder-intro p {
+    margin: 0 0 24px;
+    color: #23364A;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+
+  /* CLOSING PARAGRAPH */
+
   .experience-content .closing-paragraph {
     margin-top: 38px;
     padding-top: 30px;
     border-top: 1px solid #C2BBA8;
     font-weight: 500;
   }
+
+  /* MOBILE LAYOUT */
 
   @media (max-width: 700px) {
     .experience-section {
@@ -197,15 +216,17 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       margin-bottom: 28px;
     }
 
-    .founder-image-container {
-      margin-bottom: 32px;
-    }
-
     .founder-image {
-      max-width: 100%;
+      float: none;
+      display: block;
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      margin: 0 0 28px;
     }
 
-    .experience-content p {
+    .experience-content p,
+    .founder-intro p {
       font-size: 16px;
       line-height: 1.8;
       margin-bottom: 21px;
