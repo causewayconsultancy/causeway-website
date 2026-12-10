@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
@@ -6,48 +7,46 @@ const services = [
     number: "01",
     title: "Discovery & Problem Definition",
     introduction:
-      "Getting beneath the surface to understand what is really happening, define the challenge, and identify what matters most.",
+      "Getting beneath the surface to understand what is happening, define the challenge, and identify what matters most.",
     details: [
       "Organizational discovery and current-state assessments",
       "Problem identification and definition",
       "Root-cause analysis and systems thinking",
       "Environmental scanning and evidence gathering",
       "Opportunity identification and prioritization",
-      "Research, synthesis, and insight development"
+      "Research and synthesis"
     ],
     outcome:
-      "A clearer understanding of the challenge, its underlying causes, and where attention can make the greatest difference."
+      "A shared understanding of the challenge, its underlying causes, and where attention is needed most."
   },
   {
     number: "02",
     title: "Strategic Thinking & Decision Support",
     introduction:
-      "Bringing structure to complex decisions, connecting evidence and insight, and helping leaders determine where to focus and what to do next.",
+      "Bringing structure to complex decisions, connecting evidence and insight, and helping leaders determine where to focus and what comes next.",
     details: [
       "Strategic planning and priority setting",
       "Strategic and operational advisory",
       "Options analysis and evaluation",
       "Evidence-informed recommendations",
       "Business cases and investment rationale",
-      "Risk, opportunity, and impact assessment",
-      "Performance measurement and quality frameworks"
+      "Risk, opportunity, and impact assessment"
     ],
     outcome:
-      "Greater clarity on available options, stronger decision-making, and a more deliberate path forward."
+      "Clearer options, informed decisions, and a more deliberate path forward."
   },
   {
     number: "03",
     title: "Facilitation & Stakeholder Engagement",
     introduction:
-      "Bringing people and perspectives together to build shared understanding, challenge assumptions, and make space for better decisions.",
+      "Bringing people and perspectives together to build shared understanding, challenge assumptions, and support better decisions.",
     details: [
       "Executive and leadership team facilitation",
       "Stakeholder engagement and consultation",
       "Cross-functional collaboration",
       "Strategic and operational workshops",
       "Facilitated discovery and problem-solving",
-      "Consensus-building and organizational alignment",
-      "Workshop design and delivery"
+      "Consensus-building and organizational alignment"
     ],
     outcome:
       "Meaningful participation, stronger alignment, and decisions informed by diverse perspectives and lived experience."
@@ -56,18 +55,17 @@ const services = [
     number: "04",
     title: "Change Management & Quality Improvement",
     introduction:
-      "Turning insight and decisions into meaningful improvements through practical planning, structured quality improvement, and thoughtful, sustainable change.",
+      "Turning insight and decisions into meaningful improvements through practical planning, quality improvement, and sustainable change.",
     details: [
       "Quality improvement strategy and initiatives",
       "Process redesign and service model improvement",
-      "Performance measurement and evaluation",
+      "Performance measurement and quality frameworks",
       "Organizational change management and readiness",
       "Implementation planning, support, and evaluation",
-      "Digital health strategy, technology adoption, and workflow integration",
-      "Outcome evaluation, continuous improvement, and ongoing monitoring"
+      "Digital health strategy, technology adoption, and workflow integration"
     ],
     outcome:
-      "Practical improvements put into action, stronger adoption, and measurable outcomes that can be evaluated, refined, and sustained over time."
+      "Practical improvements, stronger adoption, and measurable progress that organizations can sustain."
   }
 ];
 ---
@@ -89,18 +87,17 @@ const services = [
 
             <p>
               Organizations face challenges that aren't always easy to define,
-              untangle, or solve. Causeway helps leaders make sense of
-              complexity, bring the right perspectives together, and create
-              the conditions for better decisions and meaningful improvement.
+              untangle, or solve. Causeway helps leaders understand complexity,
+              bring the right perspectives together, and make better decisions.
             </p>
 
             <p>
-              From understanding the problem and supporting strategic decisions
-              to facilitating collaboration, improving quality, and supporting
-              implementation, each engagement is shaped around the organization's
-              context, challenges, and desired outcomes. This work is grounded
-              in extensive healthcare experience, with an approach that can
-              also support other complex, people-centred organizations.
+              From discovery and strategic decision support to stakeholder
+              engagement, quality improvement, and implementation, each
+              engagement is shaped around the organization's context and
+              desired outcomes. The work draws on extensive healthcare
+              experience and an approach that also supports other complex,
+              people-centred organizations.
             </p>
           </div>
 
@@ -115,7 +112,7 @@ const services = [
       </div>
     </div>
 
-    <!-- SERVICES -->
+    <!-- CORE SERVICES -->
     <div class="service-grid">
       {services.map((service, index) => (
         <article class={`service service-${index + 1}`}>
@@ -152,21 +149,22 @@ const services = [
     <!-- SIGNATURE ENGAGEMENT: CAUSEWAY CLARITY SPRINT -->
     <section class="clarity-sprint-section">
       <div class="clarity-sprint-inner">
+
         <div class="clarity-sprint-intro">
           <p class="eyebrow">A Signature Engagement</p>
           <h2>Causeway Clarity Sprint</h2>
 
           <p class="clarity-sprint-lead">
-            When a challenge feels complex, the path forward is not always
+            When a challenge feels complex, the path forward isn't always
             obvious. The Causeway Clarity Sprint is a focused, facilitated
             engagement that helps organizations move from uncertainty to
             shared understanding, informed decisions, and practical next steps.
           </p>
 
           <p>
-            Rather than rushing to a solution, the Sprint creates space to ask
-            better questions, examine what is driving the challenge, and
-            determine what will make the greatest difference.
+            Rather than rushing to a solution, the Sprint creates space to
+            examine the challenge, explore what matters, and determine
+            where to focus.
           </p>
         </div>
 
@@ -184,8 +182,8 @@ const services = [
             <span class="clarity-stage-number">02</span>
             <h3>Define</h3>
             <p>
-              Clarify the problem that needs to be addressed and the decision
-              or change the work needs to support.
+              Clarify the problem and the decision or change the work
+              needs to support.
             </p>
           </article>
 
@@ -193,8 +191,8 @@ const services = [
             <span class="clarity-stage-number">03</span>
             <h3>Diagnose</h3>
             <p>
-              Examine evidence, assumptions, contributing factors, and the
-              conditions beneath the surface.
+              Examine evidence, assumptions, and the factors contributing
+              to the challenge.
             </p>
           </article>
 
@@ -202,8 +200,8 @@ const services = [
             <span class="clarity-stage-number">04</span>
             <h3>Deliberate</h3>
             <p>
-              Explore possibilities, challenge assumptions, and consider
-              options, implications, and trade-offs.
+              Explore possibilities, evaluate options, and consider
+              implications and trade-offs.
             </p>
           </article>
 
@@ -211,8 +209,7 @@ const services = [
             <span class="clarity-stage-number">05</span>
             <h3>Decide</h3>
             <p>
-              Establish a clear direction, informed decision, or set of
-              priorities.
+              Establish an informed direction, decision, or set of priorities.
             </p>
           </article>
 
@@ -220,18 +217,18 @@ const services = [
             <span class="clarity-stage-number">06</span>
             <h3>Deliver &amp; Learn</h3>
             <p>
-              Translate decisions into practical next steps, measures of
-              progress, and opportunities to learn.
+              Translate decisions into practical next steps and measures
+              of progress.
             </p>
           </article>
         </div>
 
         <div class="clarity-sprint-footer">
           <p>
-            Every Sprint is shaped around the challenge. Depending on the scope,
-            the work may include discovery conversations, evidence review,
-            facilitated working sessions, decision support, and a concise set
-            of outputs to guide what happens next.
+            Every Sprint is shaped around the challenge. Depending on its
+            scope, the work may include discovery conversations, evidence
+            review, facilitated working sessions, decision support, and
+            practical recommendations.
           </p>
 
           <a class="clarity-sprint-link" href="/contact">
@@ -239,6 +236,7 @@ const services = [
             <span aria-hidden="true">→</span>
           </a>
         </div>
+
       </div>
     </section>
 
@@ -252,11 +250,9 @@ const services = [
           <h2>Practical outputs.<br />Clearer direction.</h2>
 
           <p>
-            The value of an engagement should extend beyond the conversations
-            themselves.
-            Depending on the challenge and scope of the work, Causeway helps
-            organizations develop tangible outputs that create clarity,
-            support decisions, and make progress possible.
+            Each engagement is intended to produce more than a conversation.
+            Depending on the scope, Causeway helps organizations develop
+            tangible outputs to guide decisions and support meaningful progress.
           </p>
         </div>
 
@@ -265,8 +261,8 @@ const services = [
           <article class="output-card">
             <h3>A clearer understanding of the problem</h3>
             <p>
-              Get beneath the surface to understand what is really happening
-              and what is driving the challenge.
+              Establish a grounded picture of the challenge and what
+              is contributing to it.
             </p>
             <ul>
               <li>Discovery findings and insights</li>
@@ -278,8 +274,8 @@ const services = [
           <article class="output-card">
             <h3>A structured way forward</h3>
             <p>
-              Bring evidence, perspectives, and possibilities together to
-              make informed choices about what comes next.
+              Bring evidence and possibilities together to support
+              informed choices.
             </p>
             <ul>
               <li>Strategic recommendations</li>
@@ -291,8 +287,8 @@ const services = [
           <article class="output-card">
             <h3>Shared understanding and alignment</h3>
             <p>
-              Make space for different perspectives, surface what matters,
-              and create a stronger foundation for collective decisions.
+              Capture different perspectives and establish a stronger
+              foundation for collective decisions.
             </p>
             <ul>
               <li>Stakeholder insights and feedback</li>
@@ -304,11 +300,11 @@ const services = [
           <article class="output-card">
             <h3>A practical plan for action</h3>
             <p>
-              Translate decisions into meaningful next steps that
-              organizations can put into practice and build on.
+              Turn decisions into clear next steps that organizations
+              can put into practice.
             </p>
             <ul>
-              <li>Prioritized recommendations and improvement opportunities</li>
+              <li>Prioritized recommendations</li>
               <li>Quality improvement and implementation plans</li>
               <li>Measures to track quality, performance, and impact</li>
             </ul>
@@ -317,9 +313,8 @@ const services = [
         </div>
 
         <p class="outputs-note">
-          Every engagement is different. Outputs are shaped around the
-          organization's needs, the questions being explored, and the
-          outcomes the work is intended to support.
+          Outputs are tailored to the organization's needs, the questions
+          being explored, and the intended outcomes of the engagement.
         </p>
 
       </div>
@@ -346,14 +341,9 @@ const services = [
             Complex challenges rarely have straightforward answers.
             Meaningful progress begins with curiosity, a willingness to
             challenge assumptions, and an openness to perspectives that
-            might otherwise be overlooked.
-          </p>
-
-          <p>
-            The goal isn't simply to find an answer. It's to understand
-            the problem well enough to make a decision that moves things
-            in the right direction, then support the work of putting that
-            decision into practice.
+            might otherwise be overlooked. Understanding the problem well
+            enough to make a sound decision creates a stronger foundation
+            for meaningful, lasting change.
           </p>
         </div>
 
@@ -365,20 +355,21 @@ const services = [
       <div class="closing-inner">
         <p class="eyebrow">A Thoughtful Approach</p>
 
-        <h2>Not every challenge needs the same approach.</h2>
+        <h2>Every challenge has a different starting point.</h2>
 
         <p>
-          Causeway's services are not a prescribed sequence or a
-          one-size-fits-all solution. Engagements can focus on a
-          specific challenge or bring together several areas of
-          expertise. The starting point is understanding the
-          circumstances, the desired outcomes, and what will make
-          the greatest difference.
+          Engagements can focus on a specific challenge or bring together
+          several areas of expertise. The starting point is a conversation
+          about what is happening, what matters, and what needs to change.
         </p>
 
         <p class="closing-emphasis">
           The right next step starts with the right conversation.
         </p>
+
+        <a class="closing-link" href="/contact">
+          Start a conversation <span aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
 
@@ -423,7 +414,6 @@ const services = [
     object-position: center;
     display: block;
   }
-
 
   /* SERVICE GRID */
 
@@ -482,7 +472,6 @@ const services = [
     line-height: 1.85;
   }
 
-
   /* SERVICE DETAILS */
 
   .service-details h3,
@@ -520,7 +509,6 @@ const services = [
     background: var(--coastal);
   }
 
-
   /* SERVICE OUTCOME */
 
   .service-outcome {
@@ -534,7 +522,6 @@ const services = [
     font-size: 17px;
     line-height: 1.85;
   }
-
 
   /* CAUSEWAY CLARITY SPRINT */
 
@@ -641,7 +628,6 @@ const services = [
     color: #668A9A;
   }
 
-
   /* CLIENT OUTPUTS */
 
   .outputs-section {
@@ -744,7 +730,6 @@ const services = [
     font-style: italic;
   }
 
-
   /* APPROACH GROUNDED IN CURIOSITY */
 
   .collaboration-section {
@@ -795,7 +780,6 @@ const services = [
     margin-bottom: 20px;
   }
 
-
   /* CLOSING SECTION */
 
   .services-closing {
@@ -835,8 +819,22 @@ const services = [
     font-style: italic;
   }
 
+  .closing-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #F5F2EA;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #A8C0C7;
+    padding-bottom: 5px;
+  }
 
-  /* MOBILE */
+  .closing-link:hover {
+    color: #B7CDD2;
+  }
+
+  /* TABLET */
 
   @media (max-width: 850px) {
     .intro-grid {
@@ -893,6 +891,8 @@ const services = [
       font-size: 32px;
     }
   }
+
+  /* MOBILE */
 
   @media (max-width: 600px) {
     .services-intro {
