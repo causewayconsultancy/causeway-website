@@ -163,76 +163,30 @@ const services = [
 
           <p>
             Rather than rushing to a solution, the Sprint creates space to
-            examine the challenge, explore what matters, and determine
-            where to focus.
+            examine the challenge, connect evidence and perspectives, and
+            determine where attention and effort will make the greatest difference.
           </p>
         </div>
 
-        <div class="clarity-sprint-stages">
-          <article class="clarity-stage">
-            <span class="clarity-stage-number">01</span>
-            <h3>Discover</h3>
-            <p>
-              Understand the context, intended outcomes, and perspectives
-              shaping the challenge.
-            </p>
-          </article>
-
-          <article class="clarity-stage">
-            <span class="clarity-stage-number">02</span>
-            <h3>Define</h3>
-            <p>
-              Clarify the problem and the decision or change the work
-              needs to support.
-            </p>
-          </article>
-
-          <article class="clarity-stage">
-            <span class="clarity-stage-number">03</span>
-            <h3>Diagnose</h3>
-            <p>
-              Examine evidence, assumptions, and the factors contributing
-              to the challenge.
-            </p>
-          </article>
-
-          <article class="clarity-stage">
-            <span class="clarity-stage-number">04</span>
-            <h3>Deliberate</h3>
-            <p>
-              Explore possibilities, evaluate options, and consider
-              implications and trade-offs.
-            </p>
-          </article>
-
-          <article class="clarity-stage">
-            <span class="clarity-stage-number">05</span>
-            <h3>Decide</h3>
-            <p>
-              Establish an informed direction, decision, or set of priorities.
-            </p>
-          </article>
-
-          <article class="clarity-stage">
-            <span class="clarity-stage-number">06</span>
-            <h3>Deliver &amp; Learn</h3>
-            <p>
-              Translate decisions into practical next steps and measures
-              of progress.
-            </p>
-          </article>
+        <div class="clarity-sprint-focus">
+          <h3>A focused engagement, shaped around the challenge.</h3>
+          <p>
+            Depending on the organization's needs and the scope of the work,
+            a Clarity Sprint may include discovery conversations, evidence
+            review, stakeholder engagement, facilitated working sessions,
+            options analysis, and practical recommendations.
+          </p>
         </div>
 
         <div class="clarity-sprint-footer">
           <p>
-            Every Sprint is shaped around the challenge. Depending on its
-            scope, the work may include discovery conversations, evidence
-            review, facilitated working sessions, decision support, and
-            practical recommendations.
+            The Sprint is one way to apply the Causeway Decision Quality
+            Framework. Its scope and activities are tailored to the
+            challenge rather than following a fixed formula.
           </p>
 
-          <a class="clarity-sprint-link" href="/contact">
-            Explore whether a Clarity Sprint is right for your challenge
+          <a class="clarity-sprint-link" href="/approach">
+            Explore the Causeway approach
             <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -320,36 +274,6 @@ const services = [
       </div>
     </section>
 
-    <!-- APPROACH GROUNDED IN CURIOSITY -->
-    <section class="collaboration-section">
-      <div class="collaboration-grid">
-
-        <div class="collaboration-image">
-          <img
-            src="/causeway-values.png"
-            alt="Colleagues talking in a relaxed, contemporary meeting space with warm natural light"
-            loading="lazy"
-          />
-        </div>
-
-        <div class="collaboration-content">
-          <p class="eyebrow">An Approach Grounded in Curiosity</p>
-
-          <h2>Better decisions start with better questions.</h2>
-
-          <p>
-            Complex challenges rarely have straightforward answers.
-            Meaningful progress begins with curiosity, a willingness to
-            challenge assumptions, and an openness to perspectives that
-            might otherwise be overlooked. Understanding the problem well
-            enough to make a sound decision creates a stronger foundation
-            for meaningful, lasting change.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
     <!-- CLOSING -->
     <section class="services-closing">
       <div class="closing-inner">
@@ -360,8 +284,7 @@ const services = [
         <p>
           Each engagement is shaped around the challenge, bringing together
           the perspectives, expertise, and support needed to move it forward.
-          It begins with understanding what is happening, what matters, and
-          what needs to change.
+          It starts with understanding what is happening and what matters most.
         </p>
 
         <p class="closing-emphasis">
@@ -539,7 +462,7 @@ const services = [
 
   .clarity-sprint-intro {
     max-width: 820px;
-    margin: 0 auto 55px;
+    margin: 0 auto 42px;
     text-align: center;
   }
 
@@ -566,51 +489,39 @@ const services = [
     font-size: 19px;
   }
 
-  .clarity-sprint-stages {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-  }
-
-  .clarity-stage {
+  .clarity-sprint-focus {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px 35px;
     background: #FFFFFF;
-    border: 1px solid rgba(35, 54, 74, 0.1);
-    padding: 30px;
+    border-left: 3px solid #668A9A;
   }
 
-  .clarity-stage-number {
-    display: block;
-    margin-bottom: 16px;
-    color: #668A9A;
-    font-family: "Playfair Display", serif;
-    font-size: 30px;
-    line-height: 1;
-  }
-
-  .clarity-stage h3 {
-    margin: 0 0 10px;
+  .clarity-sprint-focus h3 {
+    margin: 0 0 12px;
     color: #23364A;
     font-family: "Playfair Display", serif;
-    font-size: 23px;
+    font-size: 25px;
     font-weight: 400;
+    line-height: 1.4;
   }
 
-  .clarity-stage p {
+  .clarity-sprint-focus p {
     margin: 0;
     color: #394D5C;
-    font-size: 15px;
-    line-height: 1.75;
+    font-size: 16px;
+    line-height: 1.8;
   }
 
   .clarity-sprint-footer {
     max-width: 850px;
-    margin: 38px auto 0;
+    margin: 30px auto 0;
     text-align: center;
   }
 
   .clarity-sprint-footer p {
     color: #394D5C;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.8;
   }
 
@@ -731,56 +642,6 @@ const services = [
     font-style: italic;
   }
 
-  /* APPROACH GROUNDED IN CURIOSITY */
-
-  .collaboration-section {
-    background: #FFFFFF;
-    color: #23364A;
-    padding: 85px 7%;
-  }
-
-  .collaboration-grid {
-    max-width: 1250px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1fr 0.9fr;
-    gap: 85px;
-    align-items: center;
-  }
-
-  .collaboration-image {
-    height: 410px;
-    overflow: hidden;
-    border-radius: 3px;
-  }
-
-  .collaboration-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-
-  .collaboration-content .eyebrow {
-    color: #668A9A;
-  }
-
-  .collaboration-content h2 {
-    margin: 0 0 25px;
-    color: #23364A;
-    font-family: "Playfair Display", serif;
-    font-size: 36px;
-    font-weight: 400;
-    line-height: 1.35;
-  }
-
-  .collaboration-content > p:not(.eyebrow) {
-    color: #23364A;
-    font-size: 17px;
-    line-height: 1.85;
-    margin-bottom: 20px;
-  }
-
   /* CLOSING SECTION */
 
   .services-closing {
@@ -859,12 +720,8 @@ const services = [
       padding: 70px 6%;
     }
 
-    .clarity-sprint-stages {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .clarity-stage {
-      padding: 25px;
+    .clarity-sprint-focus {
+      padding: 27px;
     }
 
     .outputs-section {
@@ -877,19 +734,6 @@ const services = [
 
     .output-card {
       padding: 28px 25px;
-    }
-
-    .collaboration-grid {
-      grid-template-columns: 1fr;
-      gap: 40px;
-    }
-
-    .collaboration-image {
-      height: 350px;
-    }
-
-    .collaboration-content h2 {
-      font-size: 32px;
     }
   }
 
@@ -947,7 +791,7 @@ const services = [
     }
 
     .clarity-sprint-intro {
-      margin-bottom: 35px;
+      margin-bottom: 30px;
     }
 
     .clarity-sprint-intro h2 {
@@ -962,13 +806,17 @@ const services = [
       font-size: 17px;
     }
 
-    .clarity-sprint-stages {
-      grid-template-columns: 1fr;
-      gap: 12px;
+    .clarity-sprint-focus {
+      padding: 24px;
     }
 
-    .clarity-stage {
-      padding: 25px;
+    .clarity-sprint-focus h3 {
+      font-size: 23px;
+    }
+
+    .clarity-sprint-focus p,
+    .clarity-sprint-footer p {
+      font-size: 16px;
     }
 
     .outputs-section {
@@ -1010,22 +858,6 @@ const services = [
 
     .outputs-note {
       font-size: 15px;
-    }
-
-    .collaboration-section {
-      padding: 55px 7%;
-    }
-
-    .collaboration-image {
-      height: 260px;
-    }
-
-    .collaboration-content h2 {
-      font-size: 29px;
-    }
-
-    .collaboration-content > p:not(.eyebrow) {
-      font-size: 16px;
     }
 
     .services-closing {
