@@ -28,17 +28,17 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         </div>
 
         <div class="intro-copy">
-          <p class="intro-highlight">
+          <p>
             Organizations are filled with smart people, good intentions,
             and a desire to make things better.
           </p>
-          <p class="intro-highlight">
+          <p>
             Yet many still struggle to create lasting change because they move to solutions without fully understanding the problem.
           </p>
           <p class="emphasis">
             I believe improvement begins with having a better understanding.
           </p>
-          <p class="intro-highlight">
+          <p>
             My work helps organizations slow down enough to engage the
             people closest to the work, ask better questions, understand
             what is truly driving the challenge, use evidence to create
@@ -48,7 +48,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             Even the best solution cannot succeed if we never truly
             understood the problem.
           </blockquote>
-          <p class="intro-highlight">
+          <p>
             The goal goes beyond simply solving today's challenges.
             It is to help organizations build the confidence, capability,
             and culture to make better decisions long after an engagement ends.
@@ -355,11 +355,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       margin: 0 0 24px;
     }
 
-    /* EMPHASIZED PHILOSOPHY PARAGRAPHS */
-
-    .intro-copy p.intro-highlight {
+    .intro-copy p:not(.emphasis) {
       font-size: 18px;
-      font-weight: 600;
+      font-weight: 400;
     }
 
     .intro-copy .emphasis {
