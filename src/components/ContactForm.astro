@@ -1,3 +1,4 @@
+
 ---
 const services = [
   "Facilitation, workshops, and strategic discussions",
@@ -89,50 +90,53 @@ const services = [
     </div>
 
     <fieldset class="form-field">
-      <legend>What would you like to happen next?</legend>
+      <legend>How would you prefer I follow up?</legend>
 
       <div class="choice-list">
         <label class="radio-option">
           <input
             type="radio"
             name="preferred_response"
-            value="An initial conversation"
+            value="Email"
+            required
           />
-          <span>I'd like to arrange an initial conversation.</span>
+          <span>Email</span>
         </label>
 
         <label class="radio-option">
           <input
             type="radio"
             name="preferred_response"
-            value="An email response"
+            value="Phone call"
           />
-          <span>I'd appreciate an email response.</span>
+          <span>Phone call</span>
         </label>
 
         <label class="radio-option">
           <input
             type="radio"
             name="preferred_response"
-            value="Discuss a potential engagement"
+            value="No preference"
           />
-          <span>I'd like to discuss a potential engagement.</span>
-        </label>
-
-        <label class="radio-option">
-          <input
-            type="radio"
-            name="preferred_response"
-            value="I'm just exploring and would like to make an initial connection"
-          />
-          <span>I'm just exploring and would like to make an initial connection.</span>
+          <span>No preference</span>
         </label>
       </div>
     </fieldset>
 
+    <div class="form-field" id="phone-field" hidden>
+      <label for="phone">Phone number <span>*</span></label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        autocomplete="tel"
+        placeholder="Enter your phone number"
+      />
+    </div>
+
     <p class="privacy-note">
       Please avoid including confidential, personal, or sensitive information
-      in this form. I'll be in touch using the email address you provide.
+      in this form. I'll be in touch using your preferred contact method.
     </p>
 
     <button type="submit">Send Message</button>
@@ -140,6 +144,39 @@ const services = [
     <p class="required-note">* Required fields</p>
   </form>
 </div>
+
+<script>
+  const form = document.querySelector(".contact-form form");
+  const phoneField = document.querySelector("#phone-field");
+  const phoneInput = document.querySelector("#phone");
+
+  if (form && phoneField && phoneInput) {
+    const responseOptions = form.querySelectorAll(
+      'input[name="preferred_response"]'
+    );
+
+    function updatePhoneField() {
+      const selectedOption = form.querySelector(
+        'input[name="preferred_response"]:checked'
+      );
+
+      const phoneRequired = selectedOption?.value === "Phone call";
+
+      phoneField.hidden = !phoneRequired;
+      phoneInput.required = phoneRequired;
+
+      if (!phoneRequired) {
+        phoneInput.value = "";
+      }
+    }
+
+    responseOptions.forEach((option) => {
+      option.addEventListener("change", updatePhoneField);
+    });
+
+    updatePhoneField();
+  }
+</script>
 
 <style>
   .contact-form {
@@ -178,6 +215,10 @@ const services = [
     min-width: 0;
   }
 
+  .contact-form [hidden] {
+    display: none !important;
+  }
+
   .contact-form label,
   .contact-form legend {
     display: block;
@@ -187,7 +228,7 @@ const services = [
     line-height: 1.5;
   }
 
-  .contact-form label span:not(.checkbox-option span):not(.radio-option span) {
+  .contact-form .form-field > label > span {
     color: #A13D32;
   }
 
@@ -200,6 +241,7 @@ const services = [
 
   .contact-form input[type="text"],
   .contact-form input[type="email"],
+  .contact-form input[type="tel"],
   .contact-form textarea {
     box-sizing: border-box;
     width: 100%;
@@ -315,6 +357,7 @@ const services = [
 
     .contact-form input[type="text"],
     .contact-form input[type="email"],
+    .contact-form input[type="tel"],
     .contact-form textarea {
       font-size: 16px;
     }
