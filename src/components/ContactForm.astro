@@ -1,4 +1,3 @@
-
 ---
 const services = [
   "Facilitation, workshops, and strategic discussions",
@@ -9,49 +8,67 @@ const services = [
   "Change management and implementation",
   "Human-centred AI adoption and integration",
   "Something else",
-  "I'm not sure yet"
+  "I'm not sure yet",
 ];
 ---
 
-<section class="contact-form">
+<div class="contact-form">
   <form action="https://formspree.io/f/myejjjwb" method="POST">
-    <input type="hidden" name="_subject" value="New Causeway Website Inquiry" />
+    <input
+      type="hidden"
+      name="_subject"
+      value="New Causeway website inquiry"
+    />
 
-    <div class="honeypot" aria-hidden="true">
-      <label for="website">Leave this field empty</label>
-      <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off" />
-    </div>
-
-    <div class="field-row">
-      <div class="field">
-        <label for="name">Your name <span class="required">*</span></label>
-        <input type="text" id="name" name="name" required autocomplete="name" />
-      </div>
-
-      <div class="field">
-        <label for="email">Email address <span class="required">*</span></label>
-        <input type="email" id="email" name="email" required autocomplete="email" />
-      </div>
-    </div>
-
-    <div class="field">
-      <label for="organization">
-        Organization <span class="optional">(optional)</span>
+    <div class="form-honeypot" aria-hidden="true">
+      <label>
+        Leave this field empty
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
       </label>
-      <input type="text" id="organization" name="organization" autocomplete="organization" />
     </div>
 
-    <fieldset class="service-options">
-      <legend>What kind of support are you looking for?</legend>
-      <p class="field-hint">Select all that apply. It's fine if you're not sure yet.</p>
+    <div class="form-field">
+      <label for="name">Your name <span>*</span></label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        autocomplete="name"
+        required
+      />
+    </div>
 
-      <div class="checkbox-grid">
-        {services.map((service, index) => (
-          <label class="checkbox-option" for={`service-${index}`}>
+    <div class="form-field">
+      <label for="email">Email address <span>*</span></label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        autocomplete="email"
+        required
+      />
+    </div>
+
+    <div class="form-field">
+      <label for="organization">Organization</label>
+      <input
+        type="text"
+        id="organization"
+        name="organization"
+        autocomplete="organization"
+      />
+    </div>
+
+    <fieldset class="form-field">
+      <legend>What are you interested in discussing?</legend>
+      <p class="field-help">Select all that apply.</p>
+
+      <div class="choice-list">
+        {services.map((service) => (
+          <label class="checkbox-option">
             <input
               type="checkbox"
-              id={`service-${index}`}
-              name="services"
+              name="services[]"
               value={service}
             />
             <span>{service}</span>
@@ -60,52 +77,69 @@ const services = [
       </div>
     </fieldset>
 
-    <div class="field">
-      <label for="message">
-        Tell me a little about what you're working on <span class="required">*</span>
-      </label>
+    <div class="form-field">
+      <label for="message">Tell me a little about what you're working on. <span>*</span></label>
       <textarea
         id="message"
         name="message"
         rows="6"
         required
-        placeholder="What challenge, opportunity, or project would you like support with?"
+        placeholder="A brief overview is a great place to start."
       ></textarea>
     </div>
 
-    <fieldset class="response-options">
-      <legend>How would you prefer to connect?</legend>
+    <fieldset class="form-field">
+      <legend>What would you like to happen next?</legend>
 
-      <label class="radio-option">
-        <input type="radio" name="preferred_response" value="An initial conversation" />
-        <span>An initial conversation</span>
-      </label>
+      <div class="choice-list">
+        <label class="radio-option">
+          <input
+            type="radio"
+            name="preferred_response"
+            value="An initial conversation"
+          />
+          <span>I'd like to arrange an initial conversation.</span>
+        </label>
 
-      <label class="radio-option">
-        <input type="radio" name="preferred_response" value="An email response" />
-        <span>An email response</span>
-      </label>
+        <label class="radio-option">
+          <input
+            type="radio"
+            name="preferred_response"
+            value="An email response"
+          />
+          <span>I'd appreciate an email response.</span>
+        </label>
 
-      <label class="radio-option">
-        <input type="radio" name="preferred_response" value="Discuss a potential engagement" />
-        <span>Discuss a potential engagement</span>
-      </label>
+        <label class="radio-option">
+          <input
+            type="radio"
+            name="preferred_response"
+            value="Discuss a potential engagement"
+          />
+          <span>I'd like to discuss a potential engagement.</span>
+        </label>
 
-      <label class="radio-option">
-        <input type="radio" name="preferred_response" value="Just exploring for now" />
-        <span>Just exploring for now</span>
-      </label>
+        <label class="radio-option">
+          <input
+            type="radio"
+            name="preferred_response"
+            value="I'm just exploring and would like to make an initial connection"
+          />
+          <span>I'm just exploring and would like to make an initial connection.</span>
+        </label>
+      </div>
     </fieldset>
 
     <p class="privacy-note">
-      Please don't include confidential, personal, or sensitive information.
+      Please avoid including confidential, personal, or sensitive information
+      in this form. I'll be in touch using the email address you provide.
     </p>
 
-    <button type="submit">Send inquiry</button>
+    <button type="submit">Send Message</button>
 
-    <p class="required-note"><span>*</span> Required fields</p>
+    <p class="required-note">* Required fields</p>
   </form>
-</section>
+</div>
 
 <style>
   .contact-form {
@@ -117,6 +151,7 @@ const services = [
     color: #23364A;
     font-family: "DM Sans", sans-serif;
     font-size: 17px;
+    text-align: left;
   }
 
   .contact-form form {
@@ -125,16 +160,21 @@ const services = [
     gap: 30px;
   }
 
-  .contact-form .field-row {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
+  .form-honeypot {
+    position: absolute;
+    left: -5000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
   }
 
-  .contact-form .field {
+  .contact-form .form-field {
     display: flex;
     flex-direction: column;
-    gap: 9px;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    border: 0;
     min-width: 0;
   }
 
@@ -147,20 +187,21 @@ const services = [
     line-height: 1.5;
   }
 
-  .contact-form .required {
-    color: #23364A;
+  .contact-form label span:not(.checkbox-option span):not(.radio-option span) {
+    color: #A13D32;
   }
 
-  .contact-form .optional {
+  .contact-form .field-help {
+    margin: -4px 0 8px;
     color: #465963;
     font-size: 15px;
-    font-weight: 400;
+    line-height: 1.5;
   }
 
   .contact-form input[type="text"],
   .contact-form input[type="email"],
   .contact-form textarea {
-    display: block;
+    box-sizing: border-box;
     width: 100%;
     min-height: 52px;
     padding: 13px 15px;
@@ -173,10 +214,9 @@ const services = [
     line-height: 1.5;
   }
 
-  .contact-form input::placeholder,
-  .contact-form textarea::placeholder {
-    color: #52616B;
-    opacity: 1;
+  .contact-form textarea {
+    min-height: 150px;
+    resize: vertical;
   }
 
   .contact-form input:focus,
@@ -186,33 +226,17 @@ const services = [
     border-color: #23364A;
   }
 
-  .contact-form textarea {
-    min-height: 160px;
-    resize: vertical;
+  .contact-form input::placeholder,
+  .contact-form textarea::placeholder {
+    color: #687780;
+    opacity: 1;
   }
 
-  .contact-form fieldset {
-    min-width: 0;
-    padding: 0;
-    margin: 0;
-    border: 0;
-  }
-
-  .contact-form legend {
-    margin-bottom: 8px;
-  }
-
-  .contact-form .field-hint {
-    margin: 0 0 18px;
-    color: #465963;
-    font-size: 16px;
-    line-height: 1.6;
-  }
-
-  .contact-form .checkbox-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 17px 25px;
+  .contact-form .choice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 6px;
   }
 
   .contact-form .checkbox-option,
@@ -223,51 +247,45 @@ const services = [
     color: #23364A;
     font-size: 16px;
     font-weight: 400;
-    line-height: 1.55;
+    line-height: 1.6;
     cursor: pointer;
   }
 
-  .contact-form input[type="checkbox"],
-  .contact-form input[type="radio"] {
-    flex: 0 0 20px;
-    width: 20px;
-    height: 20px;
-    margin: 2px 0 0;
+  .contact-form .checkbox-option input,
+  .contact-form .radio-option input {
+    flex: 0 0 auto;
+    width: 19px;
+    height: 19px;
+    margin: 3px 0 0;
     accent-color: #23364A;
     cursor: pointer;
-  }
-
-  .contact-form .response-options {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
   }
 
   .contact-form .privacy-note {
     margin: 0;
     color: #465963;
     font-size: 15px;
-    line-height: 1.6;
+    line-height: 1.7;
   }
 
   .contact-form button {
     align-self: flex-start;
-    min-height: 52px;
-    padding: 13px 28px;
+    min-width: 180px;
+    padding: 16px 30px;
     border: 2px solid #23364A;
-    border-radius: 4px;
+    border-radius: 3px;
     background: #23364A;
     color: #FFFFFF;
     font-family: "DM Sans", sans-serif;
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 700;
     cursor: pointer;
-    transition: background 0.2s ease, border-color 0.2s ease;
+    transition: background 0.2s ease, color 0.2s ease;
   }
 
   .contact-form button:hover {
-    background: #365F72;
-    border-color: #365F72;
+    background: #FFFFFF;
+    color: #23364A;
   }
 
   .contact-form button:focus-visible {
@@ -281,19 +299,24 @@ const services = [
     font-size: 14px;
   }
 
-  .contact-form .honeypot {
-    position: absolute;
-    left: -5000px;
-  }
-
-  @media (max-width: 600px) {
-    .contact-form .field-row,
-    .contact-form .checkbox-grid {
-      grid-template-columns: 1fr;
+  @media (max-width: 700px) {
+    .contact-form {
+      font-size: 16px;
     }
 
-    .contact-form .field-row {
+    .contact-form form {
       gap: 25px;
+    }
+
+    .contact-form label,
+    .contact-form legend {
+      font-size: 16px;
+    }
+
+    .contact-form input[type="text"],
+    .contact-form input[type="email"],
+    .contact-form textarea {
+      font-size: 16px;
     }
 
     .contact-form button {
