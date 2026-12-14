@@ -76,13 +76,13 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         and entrepreneurship.
       </p>
 
-      <a href="/services" class="cta">Explore how I can help</a>
+      <a href="/services" class="cta explore-cta">Explore how I can help</a>
     </div>
   </section>
 
   <!-- CONTACT -->
 
-  <section class="contact section" id="contact">
+  <section class="home-contact section" id="contact">
     <div class="section-inner">
       <p class="eyebrow">Start a conversation</p>
 
@@ -98,9 +98,95 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         change, I'd welcome the opportunity to talk.
       </p>
 
-      <a href="mailto:kchapman@causewayconsultancy.ca" class="cta">
+      <a href="mailto:kchapman@causewayconsultancy.ca" class="cta contact-cta">
         kchapman@causewayconsultancy.ca
       </a>
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  /* Explore button */
+
+  .intro .explore-cta {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 16px 28px;
+    border: 2px solid #23364A;
+    border-radius: 3px;
+    background: #23364A;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .intro .explore-cta:hover {
+    background: #FFFFFF;
+    color: #23364A;
+  }
+
+  .intro .explore-cta:focus-visible,
+  .home-contact .contact-cta:focus-visible {
+    outline: 3px solid #668A9A;
+    outline-offset: 4px;
+  }
+
+  /* Closing conversation section */
+
+  .home-contact {
+    background: #23364A;
+    color: #FFFFFF;
+    text-align: left;
+  }
+
+  .home-contact .eyebrow {
+    color: #C2BBA8;
+  }
+
+  .home-contact h2 {
+    color: #FFFFFF;
+  }
+
+  .home-contact p:not(.eyebrow) {
+    max-width: 700px;
+    margin: 0 0 25px;
+    color: #FFFFFF;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+  .home-contact .contact-cta {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 16px 28px;
+    border: 2px solid #FFFFFF;
+    border-radius: 3px;
+    background: transparent;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .home-contact .contact-cta:hover {
+    background: #FFFFFF;
+    color: #23364A;
+  }
+
+  @media (max-width: 700px) {
+    .home-contact p:not(.eyebrow) {
+      font-size: 16px;
+    }
+
+    .home-contact .contact-cta,
+    .intro .explore-cta {
+      display: inline-block;
+      max-width: 100%;
+      box-sizing: border-box;
+      overflow-wrap: anywhere;
+    }
+  }
+</style>
