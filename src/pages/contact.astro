@@ -1,6 +1,6 @@
-
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import ContactForm from "../components/ContactForm.astro";
 ---
 
 <BaseLayout
@@ -19,9 +19,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         the conversation.
       </p>
 
-      <a href="mailto:kchapman@causewayconsultancy.ca" class="cta">
-        kchapman@causewayconsultancy.ca
-      </a>
+      <ContactForm />
+
+      <div class="email-alternative">
+        <p>Prefer to reach out directly?</p>
+        <a href="mailto:kchapman@causewayconsultancy.ca" class="cta">
+          kchapman@causewayconsultancy.ca
+        </a>
+      </div>
     </div>
   </section>
 </BaseLayout>
@@ -29,14 +34,29 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 <style>
   .contact-intro {
     max-width: 650px;
-    margin: 30px 0 35px;
+    margin: 30px 0 45px;
     font-size: 17px;
     line-height: 1.9;
+  }
+
+  .email-alternative {
+    margin-top: 55px;
+    padding-top: 30px;
+    border-top: 1px solid #C2BBA8;
+  }
+
+  .email-alternative p {
+    margin-bottom: 15px;
+    color: #52616B;
   }
 
   @media (max-width: 700px) {
     .contact-intro {
       font-size: 15px;
+    }
+
+    .email-alternative {
+      margin-top: 40px;
     }
   }
 </style>
