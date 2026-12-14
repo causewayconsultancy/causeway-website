@@ -1,0 +1,295 @@
+---
+const services = [
+  "Facilitation, workshops, and strategic discussions",
+  "Focus groups and stakeholder engagement",
+  "Causeway Clarity Sprint",
+  "Strategic planning and decision support",
+  "Organizational and operational improvement",
+  "Change management and implementation",
+  "Human-centred AI adoption and integration",
+  "Something else",
+  "I'm not sure yet"
+];
+---
+
+<section class="contact-form">
+  <div class="form-intro">
+    <h2>Tell me what you're working on.</h2>
+    <p>
+      Whether you have a clearly defined project or are still working
+      through a challenge, I'd be happy to hear from you.
+      Share a little about what you need, and we can explore
+      whether Causeway is the right fit.
+    </p>
+  </div>
+
+  <form
+    action="https://formspree.io/f/myejjjwb"
+    method="POST"
+  >
+    <input type="hidden" name="_subject" value="New Causeway Website Inquiry" />
+
+    <!-- Spam protection -->
+    <div class="honeypot" aria-hidden="true">
+      <label for="website">Leave this field empty</label>
+      <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="name">Your name <span>*</span></label>
+        <input type="text" id="name" name="name" required autocomplete="name" />
+      </div>
+
+      <div class="field">
+        <label for="email">Email address <span>*</span></label>
+        <input type="email" id="email" name="email" required autocomplete="email" />
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="organization">Organization <span class="optional">(optional)</span></label>
+      <input type="text" id="organization" name="organization" autocomplete="organization" />
+    </div>
+
+    <fieldset class="service-options">
+      <legend>What kind of support are you looking for?</legend>
+      <p class="field-hint">Select all that apply. It's perfectly fine if you're not sure yet.</p>
+
+      <div class="checkbox-grid">
+        {services.map((service, index) => (
+          <label class="checkbox-option" for={`service-${index}`}>
+            <input
+              type="checkbox"
+              id={`service-${index}`}
+              name="services"
+              value={service}
+            />
+            <span>{service}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+
+    <div class="field">
+      <label for="message">Tell me a little about what you're working on <span>*</span></label>
+      <textarea
+        id="message"
+        name="message"
+        rows="6"
+        required
+        placeholder="What challenge, opportunity, or project would you like support with?"
+      ></textarea>
+    </div>
+
+    <fieldset class="response-options">
+      <legend>How would you prefer to connect?</legend>
+
+      <label class="radio-option">
+        <input type="radio" name="preferred_response" value="An initial conversation" />
+        <span>An initial conversation</span>
+      </label>
+
+      <label class="radio-option">
+        <input type="radio" name="preferred_response" value="An email response" />
+        <span>An email response</span>
+      </label>
+
+      <label class="radio-option">
+        <input type="radio" name="preferred_response" value="Discuss a potential engagement" />
+        <span>Discuss a potential engagement</span>
+      </label>
+
+      <label class="radio-option">
+        <input type="radio" name="preferred_response" value="Just exploring for now" />
+        <span>Just exploring for now</span>
+      </label>
+    </fieldset>
+
+    <p class="privacy-note">
+      Please don't include confidential, personal, or sensitive information
+      in this form.
+    </p>
+
+    <button type="submit">Send inquiry</button>
+
+    <p class="required-note"><span>*</span> Required fields</p>
+  </form>
+</section>
+
+<style>
+  .contact-form {
+    max-width: 780px;
+    margin: 0 auto;
+    color: #23364A;
+  }
+
+  .form-intro {
+    margin-bottom: 2.5rem;
+  }
+
+  .form-intro h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.7rem, 4vw, 2.2rem);
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    color: #23364A;
+  }
+
+  .form-intro p {
+    line-height: 1.7;
+    color: #52616B;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .field-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  label, legend {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #23364A;
+  }
+
+  label span:not(.optional) {
+    color: #668A9A;
+  }
+
+  .optional, .field-hint {
+    font-weight: 400;
+    color: #687781;
+    font-size: 0.88rem;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.85rem 1rem;
+    border: 1px solid #C2BBA8;
+    border-radius: 4px;
+    background: #fff;
+    color: #23364A;
+    font: inherit;
+    font-size: 0.95rem;
+  }
+
+  input:focus, textarea:focus {
+    outline: 2px solid #668A9A;
+    outline-offset: 2px;
+    border-color: #668A9A;
+  }
+
+  textarea {
+    resize: vertical;
+    line-height: 1.6;
+  }
+
+  fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+
+  legend {
+    margin-bottom: 0.5rem;
+  }
+
+  .field-hint {
+    margin: 0 0 1rem;
+  }
+
+  .checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem 1.25rem;
+  }
+
+  .checkbox-option, .radio-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-weight: 400;
+    line-height: 1.45;
+    cursor: pointer;
+  }
+
+  input[type="checkbox"], input[type="radio"] {
+    accent-color: #668A9A;
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .response-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .privacy-note {
+    color: #687781;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  button {
+    align-self: flex-start;
+    padding: 0.9rem 2rem;
+    background: #23364A;
+    color: #F5F2EA;
+    border: 1px solid #23364A;
+    border-radius: 4px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  button:hover {
+    background: #668A9A;
+    border-color: #668A9A;
+  }
+
+  .required-note {
+    margin: -0.75rem 0 0;
+    color: #687781;
+    font-size: 0.8rem;
+  }
+
+  .required-note span {
+    color: #668A9A;
+  }
+
+  .honeypot {
+    position: absolute;
+    left: -5000px;
+  }
+
+  @media (max-width: 600px) {
+    .field-row, .checkbox-grid {
+      grid-template-columns: 1fr;
+    }
+
+    button {
+      width: 100%;
+    }
+  }
+</style>
